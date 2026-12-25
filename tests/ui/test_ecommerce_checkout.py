@@ -77,7 +77,7 @@ def test_add_and_remove_cart_items(logged_in_page: Page) -> None:
 
     inventory_page.open_cart()
     cart_page = CartPage(logged_in_page)
-    assert cart_page.get_item_count() == 1
+    expect(cart_page.cart_items).to_have_count(1)
 
 
 @pytest.mark.ui

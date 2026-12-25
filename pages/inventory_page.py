@@ -34,3 +34,4 @@ class InventoryPage:
     def open_cart(self) -> None:
         self.cart_link.click()
         self.page.wait_for_url("**/cart.html")
+        self.page.locator('[data-test="checkout"]').wait_for(state="visible")
